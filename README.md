@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/jaya-lgtm/leetcode/tree/master/0204-count-primes) |
 | [0260-single-number-iii](https://github.com/jaya-lgtm/leetcode/tree/master/0260-single-number-iii) |
 | [0283-move-zeroes](https://github.com/jaya-lgtm/leetcode/tree/master/0283-move-zeroes) |
+| [0399-evaluate-division](https://github.com/jaya-lgtm/leetcode/tree/master/0399-evaluate-division) |
 | [0403-frog-jump](https://github.com/jaya-lgtm/leetcode/tree/master/0403-frog-jump) |
 | [0485-max-consecutive-ones](https://github.com/jaya-lgtm/leetcode/tree/master/0485-max-consecutive-ones) |
 | [0959-regions-cut-by-slashes](https://github.com/jaya-lgtm/leetcode/tree/master/0959-regions-cut-by-slashes) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0008-string-to-integer-atoi](https://github.com/jaya-lgtm/leetcode/tree/master/0008-string-to-integer-atoi) |
 | [0043-multiply-strings](https://github.com/jaya-lgtm/leetcode/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/jaya-lgtm/leetcode/tree/master/0067-add-binary) |
+| [0399-evaluate-division](https://github.com/jaya-lgtm/leetcode/tree/master/0399-evaluate-division) |
 | [0415-add-strings](https://github.com/jaya-lgtm/leetcode/tree/master/0415-add-strings) |
 | [2785-sort-vowels-in-a-string](https://github.com/jaya-lgtm/leetcode/tree/master/2785-sort-vowels-in-a-string) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/jaya-lgtm/leetcode/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -90,16 +92,19 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/jaya-lgtm/leetcode/tree/master/0399-evaluate-division) |
 | [0959-regions-cut-by-slashes](https://github.com/jaya-lgtm/leetcode/tree/master/0959-regions-cut-by-slashes) |
 | [3310-remove-methods-from-project](https://github.com/jaya-lgtm/leetcode/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/jaya-lgtm/leetcode/tree/master/0399-evaluate-division) |
 | [0959-regions-cut-by-slashes](https://github.com/jaya-lgtm/leetcode/tree/master/0959-regions-cut-by-slashes) |
 | [3310-remove-methods-from-project](https://github.com/jaya-lgtm/leetcode/tree/master/3310-remove-methods-from-project) |
 ## Graph Theory
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/jaya-lgtm/leetcode/tree/master/0399-evaluate-division) |
 | [3310-remove-methods-from-project](https://github.com/jaya-lgtm/leetcode/tree/master/3310-remove-methods-from-project) |
 ## Two Pointers
 |  |
@@ -219,6 +224,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0399-evaluate-division](https://github.com/jaya-lgtm/leetcode/tree/master/0399-evaluate-division) |
 | [0959-regions-cut-by-slashes](https://github.com/jaya-lgtm/leetcode/tree/master/0959-regions-cut-by-slashes) |
 ## Matrix
 |  |
@@ -228,4 +234,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0959-regions-cut-by-slashes](https://github.com/jaya-lgtm/leetcode/tree/master/0959-regions-cut-by-slashes) |
+## Shortest Path
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/jaya-lgtm/leetcode/tree/master/0399-evaluate-division) |
+## Bellman–Ford Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/jaya-lgtm/leetcode/tree/master/0399-evaluate-division) |
+## Floyd–Warshall Algorithm
+|  |
+| ------- |
+| [0399-evaluate-division](https://github.com/jaya-lgtm/leetcode/tree/master/0399-evaluate-division) |
 <!---LeetCode Topics End-->
