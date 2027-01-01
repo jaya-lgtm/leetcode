@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/jaya-lgtm/leetcode/tree/master/0283-move-zeroes) |
 | [0403-frog-jump](https://github.com/jaya-lgtm/leetcode/tree/master/0403-frog-jump) |
 | [0485-max-consecutive-ones](https://github.com/jaya-lgtm/leetcode/tree/master/0485-max-consecutive-ones) |
+| [0959-regions-cut-by-slashes](https://github.com/jaya-lgtm/leetcode/tree/master/0959-regions-cut-by-slashes) |
 | [1140-stone-game-ii](https://github.com/jaya-lgtm/leetcode/tree/master/1140-stone-game-ii) |
 ## Math
 |  |
@@ -89,10 +90,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Depth-First Search
 |  |
 | ------- |
+| [0959-regions-cut-by-slashes](https://github.com/jaya-lgtm/leetcode/tree/master/0959-regions-cut-by-slashes) |
 | [3310-remove-methods-from-project](https://github.com/jaya-lgtm/leetcode/tree/master/3310-remove-methods-from-project) |
 ## Breadth-First Search
 |  |
 | ------- |
+| [0959-regions-cut-by-slashes](https://github.com/jaya-lgtm/leetcode/tree/master/0959-regions-cut-by-slashes) |
 | [3310-remove-methods-from-project](https://github.com/jaya-lgtm/leetcode/tree/master/3310-remove-methods-from-project) |
 ## Graph Theory
 |  |
@@ -181,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/jaya-lgtm/leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0141-linked-list-cycle](https://github.com/jaya-lgtm/leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/jaya-lgtm/leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [0959-regions-cut-by-slashes](https://github.com/jaya-lgtm/leetcode/tree/master/0959-regions-cut-by-slashes) |
 ## Floyd's Cycle Finding Algorithm
 |  |
 | ------- |
@@ -212,4 +216,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/jaya-lgtm/leetcode/tree/master/0075-sort-colors) |
+## Union-Find
+|  |
+| ------- |
+| [0959-regions-cut-by-slashes](https://github.com/jaya-lgtm/leetcode/tree/master/0959-regions-cut-by-slashes) |
+## Matrix
+|  |
+| ------- |
+| [0959-regions-cut-by-slashes](https://github.com/jaya-lgtm/leetcode/tree/master/0959-regions-cut-by-slashes) |
+## Planar Graph
+|  |
+| ------- |
+| [0959-regions-cut-by-slashes](https://github.com/jaya-lgtm/leetcode/tree/master/0959-regions-cut-by-slashes) |
 <!---LeetCode Topics End-->
